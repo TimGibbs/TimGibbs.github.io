@@ -13,6 +13,10 @@ h1 {
   line-height: 1.2;
 }
 
+a {
+  color: inherit;
+}
+
 img {
   height: 48px;
   padding: 5px 3px;
