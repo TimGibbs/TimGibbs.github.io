@@ -24,7 +24,12 @@ img {
   vertical-align: middle;
 }
 
-.game-icon {
+.project {
+  margin: 0 8px;
+  white-space: nowrap;
+}
+
+.project img {
   border-radius: 10px;
 }
 
